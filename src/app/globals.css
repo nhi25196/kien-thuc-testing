@@ -1,0 +1,308 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@config "../../tailwind.config.ts";
+
+:root {
+  --font-heading: "Playfair Display";
+  --font-body: "Montserrat";
+  --background: #f9faf9;
+  --foreground: #111827;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --sage: #e6f0fe;
+  --sage-deep: #205ae0;
+  --ink: #111827;
+  --cta: #000000;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-sage: var(--sage);
+  --color-sage-deep: var(--sage-deep);
+  --color-ink: var(--ink);
+  --color-cta: var(--cta);
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, "Times New Roman",
+    serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 400;
+}
+
+/* —— TipTap editor —— */
+.tiptap-editor {
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 400;
+}
+
+.tiptap-editor p.is-editor-empty:first-child::before {
+  color: color-mix(in oklab, var(--muted) 60%, transparent);
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+.tiptap-editor h1 {
+  font-family: var(--font-heading), ui-serif, Georgia, serif;
+  font-size: 1.875rem;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.25;
+  margin: 1.75rem 0 0.85rem;
+  color: var(--ink);
+}
+
+.tiptap-editor h2 {
+  font-family: var(--font-heading), ui-serif, Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.3;
+  margin: 1.5rem 0 0.75rem;
+  color: var(--ink);
+}
+
+.tiptap-editor h3 {
+  font-family: var(--font-heading), ui-serif, Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.35;
+  margin: 1.25rem 0 0.5rem;
+  color: var(--ink);
+}
+
+.tiptap-editor h4 {
+  font-family: var(--font-heading), ui-serif, Georgia, serif;
+  font-size: 1.075rem;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.4;
+  margin: 1rem 0 0.4rem;
+  color: var(--ink);
+}
+
+.tiptap-editor p {
+  margin: 0.65rem 0;
+}
+
+.tiptap-editor ul {
+  list-style: disc;
+  padding-left: 1.4rem;
+  margin: 0.75rem 0;
+}
+
+.tiptap-editor ol {
+  list-style: decimal;
+  padding-left: 1.4rem;
+  margin: 0.75rem 0;
+}
+
+.tiptap-editor li {
+  margin: 0.25rem 0;
+}
+
+.tiptap-editor blockquote {
+  border-left: 3px solid var(--sage-deep);
+  color: var(--muted);
+  margin: 1rem 0;
+  padding-left: 1rem;
+  font-style: italic;
+}
+
+.tiptap-editor hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.5rem 0;
+}
+
+.tiptap-editor strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tiptap-editor u {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tiptap-editor img {
+  border-radius: 0.5rem;
+  display: block;
+  height: auto;
+  margin: 1rem 0;
+  max-width: 100%;
+}
+
+.tiptap-editor a {
+  color: var(--sage-deep);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.tiptap-editor code {
+  background-color: #f3f4f6;
+  border-radius: 0.25rem;
+  color: #111827;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875em;
+  padding: 0.15em 0.35em;
+}
+
+.tiptap-editor pre {
+  background-color: #111827;
+  border-radius: 0.5rem;
+  color: #f9fafb;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  margin: 1rem 0;
+  overflow-x: auto;
+  padding: 1rem 1.25rem;
+}
+
+.tiptap-editor pre code {
+  background: none;
+  color: inherit;
+  font-size: inherit;
+  padding: 0;
+}
+
+.tiptap-editor [style*="text-align: center"],
+.tiptap-editor .has-text-align-center {
+  text-align: center;
+}
+
+.tiptap-editor [style*="text-align: left"],
+.tiptap-editor .has-text-align-left {
+  text-align: left;
+}
+
+.tiptap-editor [style*="text-align: right"],
+.tiptap-editor .has-text-align-right {
+  text-align: right;
+}
+
+.tiptap-editor [style*="text-align: justify"],
+.tiptap-editor .has-text-align-justify {
+  text-align: justify;
+}
+
+/* —— Trang đọc bài: chỉnh bổ sung cho @tailwindcss/typography —— */
+.prose-journal {
+  color: #111827;
+}
+
+.prose-journal blockquote {
+  border-left-color: #205ae0 !important;
+  border-left-width: 4px !important;
+  color: #4b5563;
+  font-style: italic;
+  quotes: none;
+}
+
+.prose-journal blockquote p {
+  margin-top: 0.35em;
+  margin-bottom: 0.35em;
+}
+
+.prose-journal blockquote p:first-of-type::before,
+.prose-journal blockquote p:last-of-type::after {
+  content: none;
+}
+
+.prose-journal img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  border-radius: 0.5rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.prose-journal figure {
+  margin: 2rem auto;
+}
+
+.prose-journal figcaption {
+  margin-top: 0.75rem;
+  text-align: center;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #6b7280;
+}
+
+.prose-journal a {
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.prose-journal a:hover {
+  color: #205ae0;
+  text-decoration-color: #205ae0;
+}
+
+.prose-journal [style*="text-align: center"],
+.prose-journal .has-text-align-center {
+  text-align: center;
+}
+
+.prose-journal [style*="text-align: left"],
+.prose-journal .has-text-align-left {
+  text-align: left;
+}
+
+.prose-journal [style*="text-align: right"],
+.prose-journal .has-text-align-right {
+  text-align: right;
+}
+
+.prose-journal [style*="text-align: justify"],
+.prose-journal .has-text-align-justify {
+  text-align: justify;
+}
+
+.prose-journal u {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose-journal > p:empty {
+  display: none;
+}
+
+.prose-journal pre {
+  background-color: #111827;
+  border-radius: 0.5rem;
+  color: #f9fafb;
+  overflow-x: auto;
+  padding: 1.1rem 1.25rem;
+}
+
+.prose-journal pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.prose-journal :not(pre) > code {
+  background-color: #f3f4f6;
+  border-radius: 0.25rem;
+  color: #111827;
+  font-weight: 500;
+  padding: 0.15em 0.35em;
+}
+
+.prose-journal :not(pre) > code::before,
+.prose-journal :not(pre) > code::after {
+  content: none;
+}
